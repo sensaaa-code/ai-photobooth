@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>PIN Verification</h2>
+  <p>Your generated PIN: <strong>{{ pin }}</strong></p>
+  <p><img src="{{ url_for('view_capture', filename=filename) }}" alt="Captured photo" class="preview" /></p>
+  <form method="post">
+    <label for="pin">Enter PIN</label><br />
+    <input id="pin" name="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required />
+    <p><button class="button" type="submit">Export to Drive</button></p>
+  </form>
+{% endblock %}

@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f7fb;
+}
+.container {
+  max-width: 560px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.button {
+  display: inline-block;
+  background: #2864dc;
+  color: white;
+  text-decoration: none;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+.preview {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 6px;
+}

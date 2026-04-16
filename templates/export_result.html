@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Export Result</h2>
+  <p>File: <strong>{{ filename }}</strong></p>
+  <p>Status: <strong>{{ 'Success' if uploaded else 'Saved Locally' }}</strong></p>
+  <p>{{ message }}</p>
+  <p><a class="button" href="{{ url_for('start') }}">Start Another Session</a></p>
+{% endblock %}
