@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Start Session</h2>
+  <form method="post" enctype="multipart/form-data">
+    <label for="photo">Take/select photo</label><br />
+    <input id="photo" name="photo" type="file" accept="image/*" capture="environment" required />
+    <p><button class="button" type="submit">Upload & Generate PIN</button></p>
+  </form>
+{% endblock %}
